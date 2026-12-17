@@ -21,7 +21,7 @@ function fastifyRoutes (fastify, _options, next) {
 }
 
 module.exports = fp(fastifyRoutes, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/routes'
 })
 module.exports.default = fastifyRoutes
